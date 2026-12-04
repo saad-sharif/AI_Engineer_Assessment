@@ -120,7 +120,10 @@ def prepare_text(subject: str | None, body: str | None) -> str:
     else:
         body_string = body.strip()
 
-    subject_string
+    full_string = np.concatenate(subject_string," ",body_string)
+    full_string_truncated = full_string[:50]
+
+    return full_string_truncated
 
     # TODO: implement
     #raise NotImplementedError
