@@ -79,11 +79,11 @@ def compute_ticket_stats(tickets: list[dict]) -> dict:
             continue
 
         full_subjects.extend(df_subject_parsed)
-        full_avg_lengths.extend(df_length)
+        full_avg_lengths.append(df_length)
 
     top_keywords = Counter(full_subjects)
 
-    #avg_text_length = sum(full_avg_lengths) / len(full_avg_lengths)
+    avg_text_length = sum(full_avg_lengths) / len(full_avg_lengths)
 
     final_dictionary = {"top_keywords": top_keywords, "total_tickets": total_tickets, "avg_text_length" : avg_text_length}
 
