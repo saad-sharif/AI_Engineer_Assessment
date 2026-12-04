@@ -1,0 +1,242 @@
+[
+  {
+    "id": "TKT-001",
+    "subject": "Can't log into my account",
+    "body": "Hi, I've been trying to log into my account since yesterday but keep getting an 'invalid credentials' error. I've reset my password twice and it still doesn't work. My username is jdoe@example.com. Please help urgently.",
+    "created_at": "2025-01-15T09:23:00Z"
+  },
+  {
+    "id": "TKT-002",
+    "subject": "Overcharged on last invoice",
+    "body": "I was billed $249 on my January invoice but my plan is the $99/month tier. I did not authorize any upgrades. Please correct this and issue a refund for the difference. My account number is AC-44812.",
+    "created_at": "2025-01-15T10:05:00Z"
+  },
+  {
+    "id": "TKT-003",
+    "subject": "Cancel my subscription",
+    "body": "I'd like to cancel my subscription effective immediately. I no longer need the service. Please confirm cancellation and let me know if there are any final charges.",
+    "created_at": "2025-01-15T11:30:00Z"
+  },
+  {
+    "id": "TKT-004",
+    "subject": "Dashboard not loading",
+    "body": "The analytics dashboard has been showing a blank white screen since this morning. I've tried Chrome and Firefox, cleared cache, and the issue persists. Other pages work fine. This is blocking my team's daily standup.",
+    "created_at": "2025-01-15T12:45:00Z"
+  },
+  {
+    "id": "TKT-005",
+    "subject": "How do I export my data?",
+    "body": "I need to export all my project data to CSV for a quarterly review. I looked in settings but couldn't find the option. Is this available on my current plan?",
+    "created_at": "2025-01-15T13:10:00Z"
+  },
+  {
+    "id": "TKT-006",
+    "subject": null,
+    "body": "Your service is great, just wanted to say thanks to the team!",
+    "created_at": "2025-01-15T14:00:00Z"
+  },
+  {
+    "id": "TKT-007",
+    "subject": "  Urgent billing issue  ",
+    "body": "  I've been charged three times for the same month!!   My card ending in 4421 shows three $99 charges dated Jan 1, Jan 3, and Jan 5. This needs to be fixed ASAP.  ",
+    "created_at": "2025-01-15T14:30:00Z"
+  },
+  {
+    "id": "TKT-008",
+    "subject": "API returning 500 errors intermittently",
+    "body": "Our integration with your API has been getting sporadic 500 Internal Server Error responses since around 2pm UTC today. Roughly 30% of our requests fail. Endpoint: POST /v2/data/sync. Request IDs: req_8a3f, req_9b2e, req_7c1d. This is impacting our production pipeline.",
+    "created_at": "2025-01-15T15:20:00Z"
+  },
+  {
+    "id": "TKT-009",
+    "subject": "Need to add team members",
+    "body": "We recently hired 5 new engineers and I need to add them to our organization account. Can you walk me through the process or point me to the right documentation?",
+    "created_at": "2025-01-15T16:00:00Z"
+  },
+  {
+    "id": "TKT-010",
+    "subject": "Password reset not working",
+    "body": "",
+    "created_at": "2025-01-15T16:45:00Z"
+  },
+  {
+    "id": "TKT-011",
+    "subject": "",
+    "body": "",
+    "created_at": "2025-01-15T17:00:00Z"
+  },
+  {
+    "id": "TKT-012",
+    "subject": "Cancel and get refund",
+    "body": "I want to cancel my annual subscription. I signed up 2 weeks ago and your website says there's a 30-day money-back guarantee. Please process the cancellation and full refund to my original payment method.",
+    "created_at": "2025-01-15T17:30:00Z"
+  },
+  {
+    "id": "TKT-013",
+    "subject": "SSO integration broken after update",
+    "body": "After your platform update last night, our SAML-based SSO integration stopped working. None of our 200+ users can authenticate via our identity provider (Okta). We're getting a 'SAML response validation failed' error. This is a P1 for us — our entire org is locked out.",
+    "created_at": "2025-01-15T18:15:00Z"
+  },
+  {
+    "id": "TKT-014",
+    "subject": "Question about enterprise pricing",
+    "body": "We're evaluating your platform for a 500-seat deployment. Could you provide details on enterprise pricing, volume discounts, and SLA options? We'd also like to know about dedicated support and custom integrations.",
+    "created_at": "2025-01-15T19:00:00Z"
+  },
+  {
+    "id": "TKT-015",
+    "subject": "Two-factor authentication setup help",
+    "body": "I enabled 2FA on my account but now my authenticator app shows an invalid code every time. I've tried re-scanning the QR code. I don't want to get locked out. Can someone help me reset and reconfigure 2FA?",
+    "created_at": "2025-01-15T19:45:00Z"
+  },
+  {
+    "id": "TKT-016",
+    "subject": "Slow performance",
+    "body": "The dashboard is taking forever to load today. Is there an outage?",
+    "created_at": "2025-01-15T15:15:00Z"
+  },
+  {
+    "id": "TKT-017",
+    "subject": "Update Payment Method",
+    "body": "How do I change my credit card information on file?",
+    "created_at": "2025-01-15T15:30:00Z"
+  },
+  {
+    "id": "TKT-018",
+    "subject": "Login Problem",
+    "body": "It says my account is locked. How do I unlock it?",
+    "created_at": "2025-01-15T15:45:00Z"
+  },
+  {
+    "id": "TKT-019",
+    "subject": "Feature Request",
+    "body": "Can you add a way to export data to CSV format?",
+    "created_at": "2025-01-15T16:00:00Z"
+  },
+  {
+    "id": "TKT-020",
+    "subject": "Invoice Request",
+    "body": "I need a copy of my invoice for the month of January.",
+    "created_at": "2025-01-15T16:15:00Z"
+  },
+  {
+    "id": "TKT-021",
+    "subject": "Error 500",
+    "body": "I'm seeing a 500 Internal Server Error when I try to save my profile changes.",
+    "created_at": "2025-01-15T16:30:00Z"
+  },
+  {
+    "id": "TKT-022",
+    "subject": "Account Deletion",
+    "body": "Delete all my data and close my account. Thanks.",
+    "created_at": "2025-01-15T16:45:00Z"
+  },
+  {
+    "id": "TKT-023",
+    "subject": "Partnership Inquiry",
+    "body": "Interested in partnering with your company. Who should I speak with?",
+    "created_at": "2025-01-15T17:00:00Z"
+  },
+  {
+    "id": "TKT-024",
+    "subject": "Broken Link",
+    "body": "The 'Documentation' link in the footer is broken and leads to a 404 page.",
+    "created_at": "2025-01-15T17:15:00Z"
+  },
+  {
+    "id": "TKT-025",
+    "subject": "Refund Status",
+    "body": "When will I receive the refund that was promised last week?",
+    "created_at": "2025-01-15T17:30:00Z"
+  },
+  {
+    "id": "TKT-026",
+    "subject": "Feature Inquiry",
+    "body": "Are you planning on adding a mobile app for Android anytime soon?",
+    "created_at": "2025-01-15T13:40:20Z"
+  },
+  {
+    "id": "TKT-027",
+    "subject": "Payment Plan?",
+    "body": "Do you offer any financial aid or student plans for those on a tight budget?",
+    "created_at": "2025-01-15T14:00:00Z"
+  },
+  {
+    "id": "TKT-028",
+    "subject": "Account closure inquiry",
+    "body": "If I cancel my account, what happens to the data I uploaded? Is it stored for a grace period?",
+    "created_at": "2025-01-15T14:22:00Z"
+  },
+  {
+    "id": "TKT-029",
+    "subject": "Check payment",
+    "body": "Can we pay via physical check? Our corporate policy doesn't allow company credit cards.",
+    "created_at": "2025-01-15T14:45:00Z"
+  },
+  {
+    "id": "TKT-030",
+    "subject": "Refund for accidental purchase",
+    "body": "My 5-year-old clicked the 'Upgrade' button by accident. I need a refund please!",
+    "created_at": "2025-01-15T15:10:00Z"
+  },
+  {
+    "id": "TKT-031",
+    "subject": "Cancellation",
+    "body": "Please end my subscription at the end of this billing cycle. I don't want it to auto-renew.",
+    "created_at": "2025-01-15T15:35:00Z"
+  },
+  {
+    "id": "TKT-032",
+    "subject": "Press Inquiry",
+    "body": "I'm a journalist from TechCrunch. Who can I talk to about your recent funding round?",
+    "created_at": "2025-01-15T16:00:00Z"
+  },
+  {
+    "id": "TKT-033",
+    "subject": "Enterprise Billing Dispute and Contract Audit - Ref #99201",
+    "body": "To whom it may concern, I am writing on behalf of the procurement department regarding our Master Service Agreement (MSA) signed on January 15th, 2025. We have conducted an internal audit of our usage-based billing for the last three quarters and found significant discrepancies between our internal telemetry and the invoices provided by your system.  Specifically, in Section 4.2 of our contract, it states that overage charges should be capped at 15% of the base monthly recurring revenue (MRR), yet our March invoice shows an overage charge of 42%. We require a line-item breakdown of every API call made during this period, including timestamps and source IPs. Furthermore, we need to discuss the tax reconciliation for our international subsidiaries in Singapore and Ireland, as the VAT was applied incorrectly to the Singapore entity which should be exempt under the current trade treaty. Please escalate this to your finance director immediately.",
+    "created_at": "2025-01-15T09:00:00Z"
+  },
+  {
+    "id": "TKT-034",
+    "subject": "Critical Technical Issue: Recursive 500 Errors in Production Cluster",
+    "body": "Our engineering team has been tracking a catastrophic failure in the production environment since 04:00 UTC. The following stack trace is being generated across all nodes: DEBUG: [Internal Server Error] at com.app.pipeline.Executor.execute(Executor.java:452) -> java.lang.NullPointerException: Cannot invoke 'String.length()' because 'input' is null. at com.app.utils.Parser.process(Parser.java:12). This issue seems to be triggered whenever a payload exceeds 5MB. We have tried rolling back to version 2.4.1 but the database schema migration is preventing a clean downgrade. We are currently losing approximately $5,000 in GMV per hour. Attached are the full logs from the last 4 hours for your review. We need an engineer on a call now.",
+    "created_at": "2025-01-15T09:15:00Z"
+  },
+  {
+    "id": "TKT-035",
+    "subject": "Billing - Complex Multi-Entity Tax Setup Request",
+    "body": "Our organization structure is changing and we need to split our billing across five different legal entities located in France, Germany, USA, Brazil, and Japan. Entity A needs 40% of the bill, Entity B needs 20%, and the rest should be split equally. We also need each invoice to be issued in the local currency of the entity. Can your system handle this level of complexity automatically, or do we need to set up five separate accounts? If we set up five accounts, can we still have a centralized admin dashboard for our Global IT team? Please advise on the best way to structure this without losing our bulk discount.",
+    "created_at": "2025-01-15T11:45:00Z"
+  },
+  {
+    "id": "TKT-036",
+    "subject": "Technical Issue: Networking and Firewall Troubleshooting for Webhooks",
+    "body": "We are unable to receive webhooks from your server to our internal endpoint. We have whitelisted all the IP addresses listed in your documentation, but the requests are still timing out. Checking our firewall logs, we see a lot of dropped packets on port 443 originating from your CIDR blocks. We suspect there might be an MTU mismatch or a certificate handshake issue.We have tested the endpoint using Postman and it works fine from outside our network. Can you provide a packet capture (PCAP) from your end for one of the failed attempts so we can see where the connection is dropping? This is blocking our integration with our ERP system.",
+    "created_at": "2025-01-15T12:15:00Z"
+  },
+  {
+    "id": "TKT-037",
+    "subject": "Cancellation - Angry Rant about Downtime",
+    "body": "I am sick and tired of the constant downtime! Every time I have a deadline, your site goes down. It happened last Tuesday, then again on Friday, and now today! This is unprofessional and I am losing clients because of you. I pay for 'Pro' service but I am getting 'Amateur' uptime. Cancel my account immediately. I don't want a refund, I just want to never see your logo again. I will be posting about this on Twitter and LinkedIn to warn others. Delete my data, delete my profile, just be done with it.",
+    "created_at": "2025-01-15T13:00:00Z"
+  },
+  {
+    "id": "TKT-038",
+    "subject": "Other: Partnership and Co-Marketing Proposal",
+    "body": "I am the Head of Partnerships at 'TechFlow'. We have been following your growth and believe there is a massive opportunity for a co-marketing campaign.We have a newsletter with 500k subscribers and we'd like to feature your tool in an upcoming 'Product Spotlight' segment. In exchange, we'd like to discuss a referral fee for any customers we send your way.We also have a podcast where our CEO interviews industry leaders. We would love to have your founder on as a guest to talk about the future of AI. Let me know if you are interested in a quick intro call next week to discuss the logistics and potential ROI.",
+    "created_at": "2025-01-15T13:45:00Z"
+  },
+  {
+    "id": "TKT-039",
+    "subject": "Technical: Global Performance Degradation Report",
+    "body": "Our monitoring tools are showing a steady increase in P99 latency for your API across all regions. In the US-East region, latency has jumped from 200ms to 850ms. In EU-West, it is even worse, peaking at 1.2 seconds. This started exactly after your scheduled maintenance window last night.  We have checked our own code and confirmed that no changes were deployed on our side. This is impacting our checkout flow, where we call your API to calculate shipping costs. Please confirm if there is a known performance issue or if you have introduced a rate-limiting change that wasn't announced.",
+    "created_at": "2025-01-15T14:30:00Z"
+  },
+  {
+    "id": "TKT-040",
+    "subject": "Feature request: Dark mode",
+    "body": "My eyes are burning at 2 AM. Please add a dark mode to the dashboard.",
+    "created_at": "2025-01-15T11:25:00Z"
+  }
+]
